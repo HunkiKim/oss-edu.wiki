@@ -1,2 +1,3 @@
 # Learning Go
 ### [1장 Go 개발 환경 설정](https://github.com/HunkiKim/Mantech-Edu/wiki/1%EC%9E%A5-Go-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%B0-%EC%84%A4%EC%A0%95)
+### [2장 기본 데이터 타입과 선언](https://github.com/HunkiKim/Mantech-Edu/wiki/2%EC%9E%A5-%EA%B8%B0%EB%B3%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%80%EC%9E%85%EA%B3%BC-%EC%84%A0%EC%96%B8)
