@@ -5,3 +5,4 @@
 ### [4장 블록, 섀도, 제어 구조](https://github.com/HunkiKim/Mantech-Edu/wiki/4%EC%9E%A5-%EB%B8%94%EB%A1%9D,-%EC%84%80%EB%8F%84,-%EC%A0%9C%EC%96%B4-%EA%B5%AC%EC%A1%B0)
 ### [5장 함수](https://github.com/HunkiKim/Mantech-Edu/wiki/5%EC%9E%A5-%ED%95%A8%EC%88%98)
 ### [6장 포인터](https://github.com/HunkiKim/oss-edu/wiki/6%EC%9E%A5-%ED%8F%AC%EC%9D%B8%ED%84%B0)
+### [7장 타입, 메서드, 인터페이스](https://github.com/HunkiKim/oss-edu/wiki/7%EC%9E%A5-%ED%83%80%EC%9E%85,-%EB%A9%94%EC%84%9C%EB%93%9C,-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
